@@ -38,12 +38,15 @@ The application is being developed incrementally, focusing on Linux system progr
 ```bash
 make
 ./gateway
+```
 
 ## Clean
 
 To remove the compiled executable:
 
-    make clean
+```bash
+make clean
+```
 
 ## Project Status
 
